@@ -1,0 +1,10 @@
+numpy==1.26.4
+opencv-python==4.10.0.84
+deepface==0.0.95
+onnxruntime==1.17.3
+PyYAML==6.0.2
+mtcnn==0.1.1
+retina-face==0.0.16
+tqdm==4.66.5
+requests==2.32.3
+pillow==9.5.0

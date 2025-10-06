@@ -1,0 +1,17 @@
+__pycache__/
+*.tar
+*.pt
+*.pth
+*.zip
+*.mp4
+*.wav
+*.npz
+*.npy
+*.pkl
+venv/
+.venv/
+outputs/
+checkpoints/
+logs/
+data/
+

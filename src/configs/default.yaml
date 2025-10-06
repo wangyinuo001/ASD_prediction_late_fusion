@@ -1,0 +1,36 @@
+# Default configuration for the Autism Multimodal Fusion project
+
+audio:
+  sample_rate: 16000
+  frame_length: 2048
+  hop_length: 512
+  n_mels: 40
+  feature_dim: 141  # 3 audio features x 47 dimensions/audio
+  model_path: "models/audio/svm_model_params.pkl"
+  scaler_path: "models/audio/scaler.pkl"
+  onnx_path: "models/onnx/audio_svm.onnx"
+  huggingface_repo: null
+  huggingface_filename: null
+
+emotion:
+  model_path: "models/vision/autism_model.pkl"
+  scaler_path: "models/vision/scaler.pkl"
+  onnx_path: "models/onnx/vision_rf.onnx"
+  huggingface_model_id: null  # 例如 joeynmt/vision-emotion-bert
+
+face:
+  input_shape: [224, 224, 3]
+  base_weights_path: "models/keras/xception_weights.h5"
+  fine_tuned_weights_path: "models/face/autism_model_weights.pkl"
+  onnx_path: "models/onnx/face_xception.onnx"
+  huggingface_repo: null
+  huggingface_filename: null
+
+fusion:
+  audio_weight: 0.5
+  decision: "average"  # Options: average, max, weighted
+
+data:
+  audio_data_path: "src/data/audio/"
+  video_data_path: "src/data/video/"
+  output_path: "results/"

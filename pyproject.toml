@@ -1,0 +1,30 @@
+[tool]
+name = "autism-multimodal-fusion"
+version = "0.1.0"
+description = "A project for detecting autism using multimodal data (audio and video)."
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+dependencies = [
+    "tensorflow>=2.5.0",
+    "opencv-python",
+    "deepface",
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "librosa",
+    "onnxruntime",
+    "skl2onnx",
+    "PyYAML"
+]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
