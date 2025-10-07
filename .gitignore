@@ -17,3 +17,5 @@ data/
 
 .venv_infer/
 .venv_train/
+.venv_train/
+.venv_infer/
